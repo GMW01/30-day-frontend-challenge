@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Media Display</title> 
+    </head>
+    <body>
+        <h2 style="color:brown">Media Display</h2>
+        
+        <figure>
+            <a href="images/jettyimg.jpeg">
+                <img src="images/jettyimg.jpeg" alt="a web developer" width="100%" height="250px">
+            </a>
+            <figcaption><strong>A web developer working on a project</strong></figcaption>
+        </figure>
+        <hr>
+        <div>
+            <!--Music player-->
+            <audio controls>
+                <source src="media/music1.mp3" type="audio/mpeg" loop>
+                <source src="media/music1.mpeg" type="audio/mpeg">
+                <source src="media/music1.aac" type="audio/aac">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        <hr>
+        <div>
+            <!--Video player-->
+            <video controls width="400">
+                <source src="media/jettyvid.mp4" type="video/mp4">
+                <source src="media/jettyvid.webm" type="video/webm">
+                <source src="media/jettyvid.avi" type="video/avi">
+                Your browser does not support the video tag.
+            </video>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Yu-QxqPDmXM?si=HhV6knRvwZmhaRAA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    
+    </body>
+</html>

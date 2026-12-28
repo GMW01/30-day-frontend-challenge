@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>Registration form</title>
+    </head>
+    <body>
+        <form action="#" method="post">
+            <!--student details-->
+            <fieldset>
+                <legend>Student Details</legend>
+                <label for="firstname">Firstname:</label>
+                <input type="text" id="firstname" name="firstname" placeholder="john" required><br><br>
+                <label for="surname">Surname:</label>
+                <input type="text" id="surname" name="surname" placeholder="paul" required><br><br>
+                <label for="other-names">Other names:</label>
+                <input type="text" id="other-names" name="other-names" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="johnpaul@example.com" required>
+            </fieldset>
+            <!--password-->
+            <fieldset>
+                <legend>Password</legend>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br><br>
+                <label for="confirm-password">Confirm password:</label>
+                <input type="confirm-password" id="confirm-password" name="confirm-password" required>
+            </fieldset>
+            <fieldset>
+                <legend>Other Information</legend>
+                <!--dob-->
+                <label for="dob">Date of birth:</label>
+                <input type="date" id="dob" name="dob" required><br><br>
+
+                <!--gender-->
+                <label for="gender">Gender:</label>
+
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="others" name="gender" value="others">
+                <label for="others">Others</label>
+            </fieldset>
+            <fieldset>
+                <legend>COURSE</legend>
+                <label for="course">Select course</label>
+                <select id="course" name="course">
+                    <option value="">select</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JAVASCRIPT</option>
+                    <option value="backend">BACKEND</option>
+                </select><br><br>
+                <label for="course">Select course</label>
+                <select id="course" name="course">
+                    <option value="">select</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JAVASCRIPT</option>
+                    <option value="backend">BACKEND</option>
+                </select><br><br>
+                <label for="course">Select course</label>
+                <select id="course" name="course">
+                    <option value="">select</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JAVASCRIPT</option>
+                    <option value="backend">BACKEND</option>
+                </select><br><br>
+            </fieldset>
+            <!--interest-->
+            <label for="interest">Select your interest:</label><br>
+
+            <input type="checkbox" id="football" name="interest" value="football">
+            <label for="football">Football</label><br>
+
+            <input type="checkbox" id="music" name="interest" value="music">
+            <label for="music">Music</label><br>
+
+            <input type="checkbox" id="reading" name="interest" value="raeding">
+            <label for="reading">Reading</label><br>
+
+            <input type="checkbox" id="travelling" name="interest" value="travelling">
+            <label for="travelling">Travelling</label><br>
+
+            <input type="checkbox" id="gaming" name="interest" value="gaming">
+            <label for="gaming">Gaming</label><br><br>
+
+            <!--message box-->
+            <label for="message">Tell us about yourself:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="Not more than 200 words"></textarea><br><br>
+
+        <button>SUBMIT</button><br><br>
+        <button>RESET</button>
+        </form>
+        
+        <a href="#">Back to the top</a>
+    </body>
+</html>
